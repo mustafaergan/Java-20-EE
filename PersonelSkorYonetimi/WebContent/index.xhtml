@@ -10,19 +10,18 @@
 <title>Insert title here</title>
 </h:head>
 <h:body>
-   <p:textEditor widgetVar="editor2" height="300" style="margin-bottom:10px" placeholder="Enter your content">
-        <f:facet name="toolbar">
-             <span class="ql-formats">
-                <button class="ql-bold"></button>
-                <button class="ql-italic"></button>
-                <button class="ql-underline"></button>
-                <button class="ql-strike"></button>
-            </span>
-            <span class="ql-formats">
-                <select class="ql-font"></select>
-                <select class="ql-size"></select>
-            </span>
-        </f:facet>
-    </p:textEditor>
+	<center>
+		Hoş Geldiniz
+		<p:imageCompare leftImage="/resource/mustafazayif.jpg"
+                        rightImage="/resource/mustafasisman.jpg"
+                        width="250" height="215"/>
+	
+	</center>
+
+    <p:dock position="bottom">
+	    <p:menuitem value="Ana Sayfa" icon="/resource/anamenu.png" url="index.xhtml"/>
+	    <p:menuitem value="Kullanıcı Girişi" icon="/resource/login.png" url="login.xhtml"/>
+	    
+	</p:dock>
 </h:body>
 </html>
