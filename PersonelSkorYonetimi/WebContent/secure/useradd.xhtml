@@ -27,7 +27,7 @@
 	</p:menu>
 	
 	<p:panel>
-	
+	<p:messages autoUpdate="true"/>
 	 <h:panelGrid columns="3" cellpadding="5">
             <p:outputLabel for="textName" value="İsim" />
             <p:inputText id="textName" value="#{personController.personAdd.name}" required="true" label="Firstname">
@@ -48,14 +48,14 @@
             <p:message for="textPassWord" />
             
             <p:outputLabel for="textRole" value="Role" />
-            <p:inputText id="textRole" value="#{personController.personAdd.role}" required="true" label="Firstname">
-               <f:validateLength minimum="1" />
+            <p:inputText id="textRole" value="#{personController.personAdd.role}" validatorMessage="Role Gerekli">
+               <f:validateLength/> 
             </p:inputText>
             <p:message for="textRole" />
  
 			<h:outputText value=""/>
 			<h:outputText value=""/>
- 			<p:commandButton  value="Kayıt Et" actionListener="#{personController.save}" />
+ 			<p:commandButton  value="Kayıt Et" action="#{personController.save}" />
  
         </h:panelGrid>
 	
