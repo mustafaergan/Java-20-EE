@@ -1,0 +1,21 @@
+# Maven
+target/
+build/
+
+# Eclipse / IntelliJ / VS Code
+.project
+.classpath
+.settings/
+.metadata/
+Servers/
+RemoteSystemsTempFiles/
+.idea/
+*.iml
+.vscode/
+
+# Diğer
+*.class
+*.log
+.env
+.DS_Store
+Thumbs.db
