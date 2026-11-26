@@ -17,8 +17,8 @@ Java EE eğitimi sırasında yazılmış örnek projeler: JSF + PrimeFaces ile p
 ## Teknolojiler
 
 - Java 8, Maven (`war`) — `ServerSOAP` ve `clientSoap` Maven değil, Eclipse Dynamic Web projesidir; jar'ları `WebContent/WEB-INF/lib` içindedir
-- JSF 2.1.7, PrimeFaces 6.1, Hibernate 5.2.10 (JPA 2.1), MySQL Connector 5.1, Apache POI 3.7
-- Jersey 1.8, Gson 2.8.1
+- JSF 2.1.7, PrimeFaces 6.1, Hibernate 5.3.38 (JPA 2.1), MySQL Connector 5.1, Apache POI 3.7
+- Jersey 1.8, Gson 2.8.9
 - Apache Axis 1.x
 - Tomcat 9
 
